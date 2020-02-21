@@ -6,17 +6,17 @@ Lorsqu'un alchimiste souhaite publier son article, il commence par le soumettre 
 Dans le cas de l'acceptation de l'article, la phase de relecture est alors suivi d'une publication nommé **merge**. 
 
 ## Accéder aux demandes de relectures
-Les demandes, aussi appelé **pull request**, sont accessibles <a href="https://github.com/lelionvert/blog/pulls" target="_blank" rel="noopener noreferrer">ici</a> ou depuis la page d'accueil du projet, par l'onglet suivant :
+Les demandes, aussi appelées **pull request**, sont accessibles <a href="https://github.com/lelionvert/blog/pulls" target="_blank" rel="noopener noreferrer">ici</a> ou depuis la page d'accueil du projet, par l'onglet suivant :
 
 ![vue projet onglet pull request](https://cloud.benett.io/s/EGdTbEjxQnKTdsN/preview)
 
 ## Voir les relectures en cours 
-Cette page sert de répertoire pour toutes les modifications qui font ou ont fait l'objet de relecture. Parmi ces modifications peut se trouver à la fois **des soumissions de nouveaux articles** et des **améliorations ou des corrections apportées du moteur du blog** (changement de police, de la charte graphique, ajout de l'élément de SEO).
+Cette page sert de répertoire pour toutes les modifications qui font ou ont fait l'objet de relecture. Parmi celles-ci peuvent se trouver à la fois des **soumissions de nouveaux articles** et des **améliorations ou des corrections apportées du moteur du blog** (changement de police, de la charte graphique, ajout de l'élément de SEO, ...).
 
 ![vue pull request](https://cloud.benett.io/s/LWMbA8So3HmAnDD/preview)
 
 ### filtrer les pull requests concernant les articles
-Afin de distinguer les demandes de relectures d'articles et celles concernant les modifications internes du blog, il est possible d'utiliser les **labels**. Le **label** ![article](https://cloud.benett.io/s/jibW7pQGbHAbPys/preview) tout spécialement prévu à cet effet.
+Afin de distinguer les demandes de relectures d'articles et celles concernant les modifications internes du blog, il est possible d'utiliser les **labels**. Le **label** ![article](https://cloud.benett.io/s/jibW7pQGbHAbPys/preview) est tout spécialement prévu à cet effet.
 
 Afin d'appliquer le filtre sur sa recherche, deux méthodes sont possibles :
  1. cliquer sur le **label** correspondant
