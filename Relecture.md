@@ -8,6 +8,6 @@ Dans le cas de l'acceptation de l'article, la phase de relecture est alors suivi
 
 ## Accéder aux demandes de relectures
 
-Tout commence dans la section **pull request** accessible <a href="https://github.com/lelionvert/blog/pulls" target="_blank">ici</a> ou, depuis la page d'accueil, par l'onglet suivant :
+Tout commence dans la section **pull request** accessible <a href="https://github.com/lelionvert/blog/pulls" target="_blank" rel="noopener noreferrer">ici</a> ou, depuis la page d'accueil, par l'onglet suivant :
 
 ![onglet pull request](https://cloud.benett.io/s/EGdTbEjxQnKTdsN/preview)
