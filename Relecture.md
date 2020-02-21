@@ -1,4 +1,4 @@
-Avant la publication d'un article, une phase de relecture a lieu. Celle-ci a pour but de s'assurer de l'intégrité des informations et de la qualité de la rédaction. Lors de cette phase, un correcteur peut, à la fois, effectuer des corrections mineures (orthographiques, de style, de ponctuation, etc) qui ne nécessitent pas forcément un échange avec l'auteur mais aussi avoir besoin d'engager un vrai dialogue avec lui lorsque des changements plus importants sont perçus comme nécessaires. Peu importe le cas de figure dans lequel on se trouve, Github offre tous les outils nécessaires à la bonne réalisation de cette opération. 
+Avant la publication d'un article, une phase de relecture a lieu. Celle-ci a pour but de s'assurer de l'intégrité des informations et de la qualité de la rédaction. Lors de cette phase, un correcteur peut, à la fois, effectuer des corrections mineures (orthographiques, de style, de ponctuation, etc) qui ne nécessitent pas forcément un échange avec l'auteur mais aussi avoir besoin d'engager un vrai dialogue avec lui lorsque des changements plus importants sont perçus comme nécessaires. Peu importe le cas de figure, Github offre tous les outils nécessaires à la bonne réalisation de cette opération. 
 
 ## La procédure en bref
 Lorsqu'un alchimiste souhaite publier son article, il commence par le soumettre à la relecture en effectuant une **pull request**. Commence alors un échange entre l'auteur et le relecteur qui conduit soit à l'acceptation de l'article, soit à son refus. 
@@ -22,7 +22,16 @@ Afin d'appliquer le filtre sur sa recherche, deux méthodes sont possibles :
  1. cliquer sur le **label** correspondant
  2. utiliser la barre de recherche avec la requête suivante : `is:pr is:open label:article`.
 
-L'utilisation de l'une des deux méthodes restreint alors la visibilité des demandes (`is:pr`), à celles qui ne sont pas encore traitées (`is:open`) et qui concernent exclusivement des relectures d'articles (`label:article`).
+L'utilisation de l'une des deux méthodes restreint alors la visibilité des demandes (`is:pr`), à celles qui ne sont en traitement (`is:open`) et qui concernent exclusivement des relectures d'articles (`label:article`).
 
 ![vue pull request filtre label article](https://cloud.benett.io/s/pmArHftqc49fSge/preview)
 
+### suivre l'évolution de la relecture
+
+![pull request vue globale](https://cloud.benett.io/s/yXMA3eS3pi9ofn7/preview)
+
+### demander une correction locale à l'auteur
+### demander une correction globable à l'auteur
+### corriger en tant que relecteur
+#### voir l'article en preview
+### voir le rendu de l'article sur un site de test 
