@@ -6,7 +6,7 @@ Lorsqu'un alchimiste souhaite publier son article, il commence par le soumettre 
 Dans le cas de l'acceptation de l'article, la phase de relecture est alors suivi d'une publication nommé **merge**. 
 
 ## Accéder aux demandes de relectures
-Les demandes, aussi appelées **pull request**, sont accessibles <a href="https://github.com/lelionvert/blog/pulls" target="_blank" rel="noopener noreferrer">ici</a> ou depuis la page d'accueil du projet, par l'onglet suivant :
+Les demandes, aussi appelées **pull request**, sont accessibles <a href="https://github.com/lelionvert/blog/pulls" target="_blank" rel="noopener noreferrer">ici</a> ou depuis la **page d'accueil du projet**, par l'onglet suivant :
 
 ![vue projet onglet pull request](https://cloud.benett.io/s/EGdTbEjxQnKTdsN/preview)
 
@@ -15,7 +15,7 @@ Cette page sert de répertoire pour toutes les modifications qui font ou ont fai
 
 ![vue pull request](https://cloud.benett.io/s/LWMbA8So3HmAnDD/preview)
 
-### filtrer les pull requests concernant les articles
+### Filtrer les pull requests concernant les articles
 Afin de distinguer les demandes de relectures d'articles et celles concernant les modifications internes du blog, il est possible d'utiliser les **labels**. Le **label** ![article](https://cloud.benett.io/s/jibW7pQGbHAbPys/preview) est tout spécialement prévu à cet effet.
 
 Afin d'appliquer le filtre sur sa recherche, deux méthodes sont possibles :
@@ -26,12 +26,33 @@ L'utilisation de l'une des deux méthodes restreint alors la visibilité des dem
 
 ![vue pull request filtre label article](https://cloud.benett.io/s/pmArHftqc49fSge/preview)
 
-### suivre l'évolution de la relecture
+### Suivre l'évolution de la relecture
+Ci-dessous une description des différentes zones avec lesquelles un relecteur est amené à intéragir.
 
-![pull request vue globale](https://cloud.benett.io/s/yXMA3eS3pi9ofn7/preview)
+S'y trouve :
 
-### demander une correction locale à l'auteur
-### demander une correction globable à l'auteur
-### corriger en tant que relecteur
-#### voir l'article en preview
-### voir le rendu de l'article sur un site de test 
+* la zone de suivi des modifications (en rouge)
+* la zone de commentaires globaux (en orange)
+* l'onglet d'accès à l'article (en vert)
+* la zone de review (en bleu)
+
+![pull request vue globale](https://cloud.benett.io/s/BrEcS5AxyYgcJbC/preview)
+
+
+#### Suivi des modifications
+La zone en rouge permet de voir toutes les interactions qu'il y a eu avec la **pull request**. C'est comme un journal des évenements. S'y trouve par exemple l'ajout de libellés, les informations de déploiements, les commentaires, les nouvelles modifications, etc. 
+
+#### Commentaires globaux
+Cette zone est moins intéressante pour un relecteur mais connaître son existence peut s'avérer utile. Elle permet de rajouter manuellement des informations dans la zone de de suivi des modifications de la **pull request**. 
+
+#### Onglet d'accès à l'article
+Cet onglet permet d'accéder l'article à revoir. En cliquant dessus on arrive sur une page semblable à celle ci-dessous.
+
+![vue article](https://cloud.benett.io/s/L7Xao2XDasoHJxZ/preview)
+
+### Demander une correction locale à l'auteur
+
+### Demander une correction globable à l'auteur
+### Corriger en tant que relecteur
+#### Voir l'article en preview
+### Voir le rendu de l'article sur un site de test 
