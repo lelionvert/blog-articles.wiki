@@ -36,7 +36,7 @@ S'y trouve :
 * l'onglet d'accès à l'article (en vert)
 * la zone de review (en bleu)
 
-![pull request vue globale](https://cloud.benett.io/s/BrEcS5AxyYgcJbC/preview)
+![pull request vue globale](https://cloud.benett.io/s/cyJ4QmGSW4AnKMY/preview)
 
 
 #### Suivi des modifications
