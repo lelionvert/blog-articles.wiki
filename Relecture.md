@@ -16,4 +16,4 @@ Aussi appelé **pull request**, les demandes sont accessible <a href="https://gi
 
 Cette page sert de répertoire pour toutes les modifications qui font ou ont fait l'objet de relecture. Parmi ces modifications se trouve à la fois **les soumissions de nouveaux articles** et les **améliorations ou corrections apportés du moteur du blog** (changement de police, de la chartre graphique, ajout de l'élément de SEO). 
 
-Afin d'aider à distinguer ces demandes, le **label** ![article](https://cloud.benett.io/s/A4wJfNCnkxa8R4t/preview) est attaché à la **pull request** permettant de les trier en fonction de ceux-ci.
+Afin d'aider à distinguer ces demandes, le **label** ![article](https://cloud.benett.io/s/jibW7pQGbHAbPys/preview) est attaché à la **pull request** permettant de les trier en fonction de ceux-ci.
