@@ -45,14 +45,27 @@ La zone en rouge permet de voir toutes les interactions qu'il y a eu avec la **p
 #### Commentaires globaux
 Cette zone est moins intéressante pour un relecteur mais connaître son existence peut s'avérer utile. Elle permet de rajouter manuellement des informations dans la zone de de suivi des modifications de la **pull request**. 
 
-#### Onglet d'accès à l'article
-Cet onglet permet d'accéder l'article à revoir. En cliquant dessus on arrive sur une page semblable à celle ci-dessous.
+#### L'article
+L'onglet `Files changed` (en vert sur l'image précédente), lorsqu'il est cliqué, permet de visualiser l'article soumis par l'auteur. 
 
-![vue article](https://cloud.benett.io/s/L7Xao2XDasoHJxZ/preview)
+![vue article brut](https://cloud.benett.io/s/8rHMRb2iZqNwSZf/preview)
+
+Cette page présente l'article dans un **format brut** (aussi appelé **plain-text**) et plus particulièrment en [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
+
+Pour avoir une **vue enrichie**, il suffit de cliquer sur le bouton situé en en-tête du document. 
+
+![passage vue article brut vue enrichie](https://cloud.benett.io/s/jz9e7xHHgrk65tZ/preview)
+
+Cette **vue enrichie** permet un rendu de l'article proche de celui qu'il aura sur le blog. 
+
+![vue article enrichie](https://cloud.benett.io/s/YiW8RNT38RFmteR/preview)
+
+En effets, les divers éléments du langage markdowm sont **interprétés**. Ainsi, les liens, les images, les effets de style sur le texte (italque, gras, ...) et autres sont maintenant visibles à l'écran. 
+
 
 ### Demander une correction locale à l'auteur
 
 ### Demander une correction globable à l'auteur
 ### Corriger en tant que relecteur
 #### Voir l'article en preview
-### Voir le rendu de l'article sur un site de test 
+### Voir le rendu de l'article sur un site de test
