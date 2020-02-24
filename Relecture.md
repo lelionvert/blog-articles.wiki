@@ -75,7 +75,7 @@ En cliquant dessus, une zone de texte apparaît permettant de faire un commentai
 
 ![correction locale debut commentaire](https://cloud.benett.io/s/dCmsof4jD9f3Ley/preview)
 
-Une fois le commentaire rédigé, cliquer sur `Add review comment` pour que l'auteur puisse le consulter. La page se met alors à jour avec le commentaire présent et mention **pending** (en attente) qui signifie que l'auteur a une action a effectuer.
+Une fois le commentaire rédigé, cliquer sur `Add review comment` pour que l'auteur puisse le consulter. La page se met alors à jour avec le commentaire présent et la mention **pending** (en attente) qui signifie que l'auteur a une action a effectuer.
 
 ![correction locale commentaire validé](https://cloud.benett.io/s/mtyWRKsWYaZ2zmw/preview)
 
@@ -93,4 +93,31 @@ En en-tête du document se trouve un menu à dérouler avec une entrée **Edit f
 ...
 
 ### Demander une correction globable à l'auteur
-### Voir le rendu de l'article sur un site de test
+
+## Voir le rendu de l'article sur un site de test
+
+Dans la vue 
+
+## Valider et publier un article
+
+Que ce soit dans la vue **suivi des modifications** ou dans la vue **article**, un article peut-être validé depuis le menu **add your review** en haut de page à droite. 
+
+Depuis la page **suivi des modifications** : 
+
+![pull request vue globale add review](https://cloud.benett.io/s/cMNfA6oTN36emws/preview)
+
+Ou depuis la page de consultation de l'**article** :
+
+![vue article add review](https://cloud.benett.io/s/jANbJb525qcwKT2/preview)
+
+Dans les deux cas, la même fenêtre s'ouvre
+
+![final review](https://cloud.benett.io/s/NDDngmXHtyf8FTx/preview)
+
+
+Dans cette fenêtre les deux options intéressantes sont : 
+
+- la soumission d'un commentaire SANS approbation (en rouge)
+- l'approbation des correction -avec ou sans commentaire- (en vert)
+
+La validation se fait à l'aide de bouton vert en bas à gauche.
