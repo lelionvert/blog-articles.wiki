@@ -60,7 +60,7 @@ Cette **vue enrichie** permet un rendu de l'article proche de celui qu'il aura s
 
 ![vue article enrichie](https://cloud.benett.io/s/YiW8RNT38RFmteR/preview)
 
-En effets, les divers éléments du langage markdowm sont **interprétés**. Ainsi, les liens, les images, les effets de style sur le texte (italque, gras, ...) et autres sont maintenant visibles à l'écran. 
+En effets, les divers éléments du langage markdowm sont **interprétés**, c'est-à-dire que les liens, les images, les effets de style sur le texte (italque, gras, ...) et autres sont maintenant visibles à l'écran. 
 
 
 ### Demander une correction locale à l'auteur
@@ -75,11 +75,22 @@ En cliquant dessus, une zone de texte apparaît permettant de faire un commentai
 
 ![correction locale debut commentaire](https://cloud.benett.io/s/dCmsof4jD9f3Ley/preview)
 
-Une fois le commentaire rédigé, cliquer sur `Add review comment` pour que l'auteur puisse le consulter.
+Une fois le commentaire rédigé, cliquer sur `Add review comment` pour que l'auteur puisse le consulter. La page se met alors à jour avec le commentaire présent et mention **pending** (en attente) qui signifie que l'auteur a une action a effectuer.
 
-![correction localec commentaire validé](https://cloud.benett.io/s/mtyWRKsWYaZ2zmw/preview)
+![correction locale commentaire validé](https://cloud.benett.io/s/mtyWRKsWYaZ2zmw/preview)
+
+
+### Corriger en tant que relecteur
+
+**IMPOSSIBLE DEPUIS UN FORK DU REPOS**
+
+En tant que relecteur, il est aussi possible de corriger directement, par exemple pour supprimer une typo. Pour ce faire, **la première opération consiste à passer en mode édition**.
+
+En en-tête du document se trouve un menu à dérouler avec une entrée **Edit file**. 
+
+![ve article brut menu edition](https://cloud.benett.io/s/RnSq8DGewTxAyoR/preview)
+
+...
 
 ### Demander une correction globable à l'auteur
-### Corriger en tant que relecteur
-#### Voir l'article en preview
 ### Voir le rendu de l'article sur un site de test
