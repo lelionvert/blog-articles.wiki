@@ -50,7 +50,7 @@ L'onglet `Files changed` (en vert sur l'image précédente), lorsqu'il est cliqu
 
 ![vue article brut](https://cloud.benett.io/s/8rHMRb2iZqNwSZf/preview)
 
-Cette page présente l'article dans un **format brut** (aussi appelé **plain-text**) et plus particulièrment en [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
+Cette page présente l'article dans un **format brut** (aussi appelé **plain-text**, ou **vue source**) et plus particulièrment en [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
 
 Pour avoir une **vue enrichie**, il suffit de cliquer sur le bouton situé en en-tête du document. 
 
@@ -64,6 +64,20 @@ En effets, les divers éléments du langage markdowm sont **interprétés**. Ain
 
 
 ### Demander une correction locale à l'auteur
+
+En revenant sur la vue **format brut**, le correcteur peut faire des demandes de **corrections locales**.
+
+La première étape consiste à faire passer son curseur dans la gouttière du document sur la ligne où une erreur a été repérée. En faisant cela, un bouton `+` sur fond bleu apparaît (voir ci-dessous) : 
+
+![correction locale ligne à commenter](https://cloud.benett.io/s/dMxzEiJscgGZQAM/preview)
+
+En cliquant dessus, une zone de texte apparaît permettant de faire un commentaire.
+
+![correction locale debut commentaire](https://cloud.benett.io/s/dCmsof4jD9f3Ley/preview)
+
+Une fois le commentaire rédigé, cliquer sur `Add review comment` pour que l'auteur puisse le consulter.
+
+![correction localec commentaire validé](https://cloud.benett.io/s/mtyWRKsWYaZ2zmw/preview)
 
 ### Demander une correction globable à l'auteur
 ### Corriger en tant que relecteur
